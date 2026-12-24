@@ -1,0 +1,126 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Yona Café | Cafeteria temática em Joinville</title><meta name="description" content="Cafeteria temática no Costa e Silva, Joinville. Cafés, bebidas com chantilly, bolinhos e sobremesas, com estante de jogos.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--tinta:#12211a;--folha:#1f4a33;--verde:#4fb46c;--sol:#f4c430;--tomate:#e8503a;--ceu:#4aa3df;--creme:#f7f0e1;--papel:#fffaf0}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 'Nunito Sans',system-ui,sans-serif;background:var(--creme);color:var(--tinta);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,.num{font-family:Rubik,sans-serif;line-height:1.05}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:72px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--sol);color:var(--tinta);font:800 16px Rubik;text-decoration:none;border-radius:6px;border:3px solid var(--tinta);box-shadow:4px 4px 0 var(--tinta)}
+.btn.ghost{background:transparent;color:#fff;border-color:#fff;box-shadow:4px 4px 0 rgba(255,255,255,.35)}
+.btn.mini{min-height:46px;font-size:15px;padding:0 20px;box-shadow:3px 3px 0 var(--tinta)}
+.kick{font:700 13px Rubik;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px;display:flex;gap:6px;align-items:center}
+.kick i{width:12px;height:12px;background:var(--tomate);display:inline-block}.kick i+i{background:var(--sol);border-radius:50%}.kick i+i+i{background:var(--ceu);border-radius:0;transform:rotate(45deg) scale(.8)}
+/* barra */
+.bar{position:sticky;top:0;z-index:20;background:var(--tinta);color:#fff;border-bottom:3px solid var(--verde)}
+.bar .w{display:flex;justify-content:space-between;align-items:center;min-height:60px;gap:12px}
+.logo{font:800 22px Rubik;letter-spacing:.04em;display:flex;align-items:center;gap:8px}.logo small{font:600 11px Rubik;letter-spacing:.3em;display:block;color:var(--verde)}
+.logo svg{width:26px;height:26px}
+.bar .btn{min-height:42px;padding:0 16px;font-size:14px;box-shadow:none;border-width:2px;border-color:var(--sol)}
+/* topo */
+.hero{background:var(--tinta);color:#fff;padding:0}
+.hero .ph{aspect-ratio:4/3.3;overflow:hidden}.hero .ph img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:36px 20px 56px}
+.hero h1{font-size:clamp(46px,13vw,104px);font-weight:800;letter-spacing:-.02em;margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--sol)}
+.hero p{font-size:19px;max-width:34ch;color:#e6efe8;margin-bottom:28px}
+.hero .bt{display:flex;flex-direction:column;align-items:flex-start;gap:14px;flex-wrap:wrap}
+.hero .bt .btn{min-width:230px}@media(min-width:860px){.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:640px}.hero .ph{order:2;aspect-ratio:auto;height:100%}.hero .tx{order:1;align-self:center;padding:60px max(20px,calc((100vw - 1120px)/2)) 60px max(20px,calc((100vw - 1120px)/2))}}
+.faixa{background:var(--tomate);color:#fff;padding:20px 0;overflow:hidden}
+.faixa .w{display:flex;justify-content:space-between;gap:10px 28px;flex-wrap:wrap;font:700 16px Rubik}
+.faixa b{font-size:28px;color:#fff}
+/* vitrine */
+.vit{background:var(--papel)}
+.vit h2,.casa h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2{font-size:clamp(34px,8vw,60px);font-weight:800;margin-bottom:12px}
+.vit .sub{max-width:46ch;margin-bottom:36px;color:#3e4d44}
+.grid{display:grid;gap:34px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{background:#fff;border:3px solid var(--tinta);border-radius:8px;overflow:hidden;box-shadow:7px 7px 0 var(--verde);min-width:0}
+.card.c1{box-shadow:7px 7px 0 var(--sol)}.card.c2{box-shadow:7px 7px 0 var(--tomate)}
+.card .pic{aspect-ratio:4/4.6;border-bottom:3px solid var(--tinta)}.card .pic img{width:100%;height:100%;object-fit:cover}
+.ct{padding:20px 20px 24px;position:relative}.num{position:absolute;right:18px;top:12px;font-size:34px;font-weight:800;color:#e6dcc4}
+.ct h3{font-size:24px;font-weight:700;margin-bottom:8px;padding-right:50px}.ct p{margin-bottom:18px;color:#3e4d44}
+/* casa */
+.casa{background:var(--folha);color:#fff}
+.casa .g2{display:grid;gap:34px;grid-template-columns:minmax(0,1fr);align-items:center}
+@media(min-width:860px){.casa .g2{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
+.casa .pic{border:3px solid #fff;border-radius:8px;box-shadow:8px 8px 0 var(--sol)}.casa .pic img{width:100%}
+.casa p{color:#e3eee6;margin-bottom:14px}.casa .kick{color:var(--sol)}
+.jogo{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.jogo span{background:var(--sol);color:var(--tinta);font:700 14px Rubik;padding:8px 14px;border-radius:50px}
+.frase{background:var(--sol);padding:80px 0;text-align:left}
+.frase p{font:800 clamp(30px,7.4vw,66px)/1.1 Rubik;color:var(--tinta);max-width:20ch}
+/* galeria */
+.gal .gg{display:grid;gap:20px;grid-template-columns:minmax(0,1fr);margin-top:30px}
+@media(min-width:760px){.gal .gg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.gal .pic{border:3px solid var(--tinta);border-radius:8px;overflow:hidden;aspect-ratio:1/1}.gal .pic img{width:100%;height:100%;object-fit:cover}
+/* depoimentos */
+.dep{background:var(--tinta);color:#fff}.dep h2{color:#fff}.dep .kick{color:var(--sol)}
+.dep .tt{display:grid;gap:24px;grid-template-columns:minmax(0,1fr);margin-top:30px}
+@media(min-width:900px){.dep .tt{grid-template-columns:repeat(3,minmax(0,1fr))}}
+figure.dep{background:var(--papel);color:var(--tinta);border-radius:8px;padding:26px;border-top:8px solid var(--verde);margin:0;min-width:0}
+figure.dep:nth-child(2){border-color:var(--sol)}figure.dep:nth-child(3){border-color:var(--tomate)}
+figure.dep blockquote{font-size:16px;margin-bottom:16px}figure.dep figcaption{font:700 14px Rubik;color:#3e4d44}
+/* pedido */
+.ped{background:var(--papel)}
+[data-pedido]{background:#fff;border:3px solid var(--tinta);border-radius:8px;padding:26px;max-width:640px;box-shadow:8px 8px 0 var(--ceu);margin-top:26px}
+[data-pedido] fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:20px}
+[data-pedido] legend{font:700 20px Rubik;margin-bottom:12px}
+[data-pedido] label:has(input[type=checkbox]){border:2px solid var(--tinta);border-radius:6px;padding:10px 16px;display:flex;align-items:center;background:#fff}
+[data-pedido] label:has(input[type=checkbox]:checked){background:var(--folha);color:#fff;border-color:var(--folha)}
+[data-pedido] label:has(:focus-visible){outline:3px solid var(--ceu);outline-offset:2px}
+[data-pedido] input[type=text]{border:2px solid var(--tinta);border-radius:6px;padding:0 14px;margin:8px 0 18px;font-family:inherit}
+[data-pedido] [data-msg]{background:var(--creme);padding:14px;border-radius:6px;margin-bottom:20px;font-size:15px}
+/* duvidas */
+.duv details{border-bottom:2px solid var(--tinta);padding:6px 0;max-width:760px}.duv summary{font:700 19px Rubik}.duv details p{padding:4px 0 18px;color:#3e4d44}
+/* horario */
+.hor{background:var(--folha);color:#fff}.hor .g2{display:grid;gap:36px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:860px){.hor .g2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hor ul{list-style:none;padding:0;max-width:440px}.hor li{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.25)}
+.hor .kick{color:var(--sol)}.hor address{font-style:normal;margin-bottom:22px;font-size:19px}
+footer{background:var(--tinta);color:#c5d4ca;padding:34px 0 120px;font-size:14px}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}.fixo .btn{width:100%}
+@media(min-width:860px){.fixo{display:none}}
+</style></head><body>
+<header class="bar"><div class="w"><div class="logo"><svg viewBox="0 0 24 24"><path d="M12 22C12 12 6 8 2 7c0 8 4 13 10 15Zm0 0c0-9 5-13 10-14-1 8-5 13-10 14Z" fill="#4fb46c"/></svg><div>YONA<small>CAFÉ</small></div></div><a data-btn class="btn" href="https://wa.me/5547991652594?text=Oi%2C%20Yona%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></div></header>
+<main>
+<section class="hero"><div class="ph"><img src="img/mesa.jpg" alt="Mesa com café, bebida com chantilly, bolinhos e sobremesa" width="1200" height="1000"></div>
+<div class="tx"><div class="kick" data-abre="0" style="color:var(--sol)"><i></i><i></i><i></i>&nbsp;Cafeteria temática · Joinville</div>
+<h1 data-abre="1">Café, doce e <em>jogo</em> na mesa.</h1><p data-abre="2">Cafés, bebidas com chantilly, bolinhos e sobremesas no Costa e Silva, com estante de jogos para usar enquanto você fica.</p>
+<div class="bt" data-abre="3"><a data-btn class="btn" href="https://wa.me/5547991652594?text=Oi%2C%20Yona%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="btn ghost" href="#vitrine">Ver a vitrine</a></div></div></section>
+<div class="faixa"><div class="w"><span><b>4,9</b> no Google</span><span><b>320</b> avaliações</span><span>Quarta a domingo, a partir das 15h</span></div></div>
+<section class="vit" id="vitrine"><div class="w"><div class="kick"><i></i><i></i><i></i>&nbsp;Da vitrine</div><h2>O que vai à mesa</h2><p class="sub">Toque em pedir e a mensagem já vai pronta para o WhatsApp da casa. Preço e o que tem hoje, eles respondem na hora.</p><div class="grid"><article class="card c0" data-entra="foto"><div class="pic"><img src="img/cafe.jpg" alt="Café com arte na espuma" loading="lazy"></div><div class="ct"><span class="num">01</span><h3>Café com arte na espuma</h3><p>Servido em taça de vidro, com desenho na espuma.</p><a data-btn class="btn mini" href="https://wa.me/5547991652594?text=Oi%2C%20Yona%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Caf%C3%A9%20com%20arte%20na%20espuma.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card c1" data-entra="foto"><div class="pic"><img src="img/taca.jpg" alt="Taça com chantilly" loading="lazy"></div><div class="ct"><span class="num">02</span><h3>Taça com chantilly</h3><p>Bebida em camadas, chantilly e raspas por cima.</p><a data-btn class="btn mini" href="https://wa.me/5547991652594?text=Oi%2C%20Yona%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Ta%C3%A7a%20com%20chantilly.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card c2" data-entra="foto"><div class="pic"><img src="img/bolo.jpg" alt="Bolinho com sorvete e calda" loading="lazy"></div><div class="ct"><span class="num">03</span><h3>Bolinho com sorvete e calda</h3><p>No prato, com sorvete, calda e morango.</p><a data-btn class="btn mini" href="https://wa.me/5547991652594?text=Oi%2C%20Yona%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Bolinho%20com%20sorvete%20e%20calda.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card c0" data-entra="foto"><div class="pic"><img src="img/roll.jpg" alt="Bolinho com cobertura" loading="lazy"></div><div class="ct"><span class="num">04</span><h3>Bolinho com cobertura</h3><p>Cobertura cremosa e morango no topo.</p><a data-btn class="btn mini" href="https://wa.me/5547991652594?text=Oi%2C%20Yona%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Bolinho%20com%20cobertura.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card c1" data-entra="foto"><div class="pic"><img src="img/ovos2.jpg" alt="Ovos mexidos na tábua" loading="lazy"></div><div class="ct"><span class="num">05</span><h3>Ovos mexidos na tábua</h3><p>Ovos mexidos, queijo derretido e tomate, na tábua de madeira.</p><a data-btn class="btn mini" href="https://wa.me/5547991652594?text=Oi%2C%20Yona%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Ovos%20mexidos%20na%20t%C3%A1bua.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card c2" data-entra="foto"><div class="pic"><img src="img/sobremesa.jpg" alt="Sobremesa com sorvete" loading="lazy"></div><div class="ct"><span class="num">06</span><h3>Sobremesa com sorvete</h3><p>Fatia dourada, sorvete e calda com confeitos coloridos.</p><a data-btn class="btn mini" href="https://wa.me/5547991652594?text=Oi%2C%20Yona%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Sobremesa%20com%20sorvete.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="casa"><div class="w g2"><div data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada do Yona Café" width="1400" height="785"></div></div>
+<div data-entra="sobe"><div class="kick"><i></i><i></i><i></i>&nbsp;A casa</div><h2>Costa e Silva, Joinville</h2><p>R. Marquês de Olinda, 550. Um lugar para tomar café sem pressa, com jogos de cartas e de tabuleiro disponíveis à mesa.</p><p>Segundo quem já foi, os jogos não têm custo extra enquanto você está no café.</p><div class="jogo"><span>Jogos de cartas</span><span>Jogos de tabuleiro</span><span>Café e doces</span></div></div></div></section>
+<section class="frase"><div class="w"><p data-palavras>Um café para sentar, jogar e ficar mais um pouco.</p></div></section>
+<section class="gal"><div class="w"><div class="kick"><i></i><i></i><i></i>&nbsp;Galeria</div><h2>Mais da mesa</h2><div class="gg">
+<div data-entra="foto"><div class="pic"><img src="img/ovos.jpg" alt="Prato de ovos mexidos com queijo" loading="lazy"></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/bolo.jpg" alt="Bolinho com sorvete, calda e morango" loading="lazy" style="object-position:30% 40%"></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/taca.jpg" alt="Bebida com chantilly em taça" loading="lazy"></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/sobremesa.jpg" alt="Sobremesa com sorvete e calda" loading="lazy" style="object-position:50% 80%"></div></div></div></div></section>
+<section class="dep"><div class="w"><div class="kick"><i></i><i></i><i></i>&nbsp;No Google</div><h2>Quem deu 5 estrelas</h2><div class="tt"><figure class="dep"><blockquote>Cafeteria com proposta única na cidade! Você pode ir para simplesmente tomar um café, com bolos, bolinhos, tapiocas, cuscus de vários sabores, tudo preparado com muito carinho e ingredientes excelentes ou tudo isso jogando sem qualquer custo adicional uma infinidade de jogos de cartas e tabuleiros. Eles possuem centenas de jogos e instrutores para ensinar a guiar em cada um dos jogos disponíveis. Ambiente super descontraído e confortável, fantástico para vir com a família ou amigos. Ah, atualizando comentário: nos fins de semana fazem uns caldos deliciosos, em particular o Caldo de Quenga 😊. Tem que experimentar!</blockquote><figcaption>Ronaldo D. · 5 estrelas no Google</figcaption></figure><figure class="dep"><blockquote>O Yona Café foi um dos primeiros locais que conheci em Joinville! E desde de sempre a equipe sempre acolhedora me fez sentir em casa logo de cara!<br>Quanto as bebidas, ja experimentei todas as disponíveis!! Minha favorita,  o Winter Coffee!!!<br>Citarei alguns nomes que fazem e fizeram parte dessa jornada. Luis, Jade, Eve, Estela, Gabi!<br><br>Obrigado a todos vcs por estes momentos!!!<br><br>Ahhh...o pão de mel da Jade, é o melhor tb!!!!</blockquote><figcaption>Rafael C. · 5 estrelas no Google</figcaption></figure><figure class="dep"><blockquote>Procuramos um café aberto ao domingo em Joinville e por sorte encontramos esse que foi uma bela surpresa. Comemos cuscuz de carne de panela e outro de frango e ambos estavam divinos em sabores. O café que eu tomei também estava uma delícia. O Yona tem uma estante com jogos variados e não cobra pelo uso no período em que estivermos no café. Jogamos dois que não conhecíamos e achei bem legal para um quebra gelo em um grupo maior de pessoas. Recomendo o lugar e o cuscuz.</blockquote><figcaption>Jéssica P. · 5 estrelas no Google</figcaption></figure></div></div></section>
+<section class="ped"><div class="w"><div class="kick"><i></i><i></i><i></i>&nbsp;Pedido</div><h2>Monte o seu pedido</h2><p>Marque o que quer e enviamos a mensagem pronta para o WhatsApp.</p>
+<form data-pedido="5547991652594" data-oi="Oi, Yona Café! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?"><fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="Café" checked>Café</label><label><input type="checkbox" value="Bebida com chantilly">Bebida com chantilly</label><label><input type="checkbox" value="Bolinho">Bolinho</label><label><input type="checkbox" value="Ovos mexidos">Ovos mexidos</label><label><input type="checkbox" value="Sobremesa com sorvete">Sobremesa com sorvete</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Yona Café! Vim pelo site e quero fazer um pedido.</p><a data-btn data-envia class="btn" href="https://wa.me/5547991652594" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="w"><div class="kick"><i></i><i></i><i></i>&nbsp;Dúvidas</div><h2>Antes de ir</h2>
+<details><summary>Como faço o pedido?</summary><p>Pelo WhatsApp: marque os itens acima ou toque em pedir em qualquer item da vitrine.</p></details>
+<details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp. Os valores e o que tem hoje a casa confirma na hora.</p></details>
+<details><summary>Tem jogos?</summary><p>Tem estante com jogos de cartas e de tabuleiro para usar à mesa. Segundo avaliações de clientes, sem custo extra.</p></details>
+<details><summary>Quando abre?</summary><p>De quarta a domingo, das 15h às 21h. Segunda e terça fechado.</p></details>
+<details><summary>Onde fica?</summary><p>R. Marquês de Olinda, 550, Costa e Silva, Joinville - SC.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details></div></section>
+<section class="hor"><div class="w g2"><div><div class="kick"><i></i><i></i><i></i>&nbsp;Horário</div><h2>Venha tomar um café</h2><ul><li><span>Segunda-feira</span><b>Fechado</b></li><li><span>Terça-feira</span><b>Fechado</b></li><li><span>Quarta-feira</span><b>15h – 21h</b></li><li><span>Quinta-feira</span><b>15h – 21h</b></li><li><span>Sexta-feira</span><b>15h – 21h</b></li><li><span>Sábado</span><b>15h – 21h</b></li><li><span>Domingo</span><b>15h – 21h</b></li></ul></div>
+<div><div class="kick"><i></i><i></i><i></i>&nbsp;Endereço</div><address>R. Marquês de Olinda, 550<br>Costa e Silva, Joinville - SC<br>89219-025</address><a data-btn class="btn" href="https://wa.me/5547991652594?text=Oi%2C%20Yona%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Falar no WhatsApp</a></div></div></section>
+</main>
+<footer><div class="w">Yona Café · Cafeteria temática · Joinville - SC · @yona_cafeteria</div></footer>
+<div class="fixo" id="fixo"><a data-btn class="btn" href="https://wa.me/5547991652594?text=Oi%2C%20Yona%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>addEventListener('scroll',()=>document.getElementById('fixo').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
